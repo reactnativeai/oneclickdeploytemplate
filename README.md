@@ -1,15 +1,10 @@
-# Agent Starter for React
+# One Click Deploy Frontend Livekit Starterkit
 
 This is a starter template for [LiveKit Agents](https://docs.livekit.io/agents) that provides a simple voice interface using the [LiveKit JavaScript SDK](https://github.com/livekit/client-sdk-js). It supports [voice](https://docs.livekit.io/agents/start/voice-ai), [transcriptions](https://docs.livekit.io/agents/build/text/), and [virtual avatars](https://docs.livekit.io/agents/integrations/avatar).
 
 Also available for:
 [Android](https://github.com/livekit-examples/agent-starter-android) • [Flutter](https://github.com/livekit-examples/agent-starter-flutter) • [Swift](https://github.com/livekit-examples/agent-starter-swift) • [React Native](https://github.com/livekit-examples/agent-starter-react-native)
 
-<picture>
-  <source srcset="./.github/assets/readme-hero-dark.webp" media="(prefers-color-scheme: dark)">
-  <source srcset="./.github/assets/readme-hero-light.webp" media="(prefers-color-scheme: light)">
-  <img src="./.github/assets/readme-hero-light.webp" alt="App screenshot">
-</picture>
 
 ### Features:
 
@@ -48,18 +43,7 @@ agent-starter-react/
 
 ## Getting started
 
-> [!TIP]
-> If you'd like to try this application without modification, you can deploy an instance in just a few clicks with [LiveKit Cloud Sandbox](https://cloud.livekit.io/projects/p_/sandbox/templates/agent-starter-react).
 
-[![Open on LiveKit](https://img.shields.io/badge/Open%20on%20LiveKit%20Cloud-002CF2?style=for-the-badge&logo=external-link)](https://cloud.livekit.io/projects/p_/sandbox/templates/voice-assistant-frontend)
-
-Run the following command to automatically clone this template.
-
-```bash
-lk app create --template voice-assistant-frontend
-```
-
-Then run the app with:
 
 ```bash
 pnpm install
@@ -96,7 +80,9 @@ You can update these values in [`app-config.ts`](./app-config.ts) to customize b
 
 #### Environment Variables
 
-You'll also need to configure your LiveKit credentials in `.env.local` (copy `.env.example` if you don't have one):
+You'll also need to configure your LiveKit credentials in `.env.local and the .env` 
+
+
 
 ```env
 LIVEKIT_API_KEY=your_livekit_api_key
@@ -106,8 +92,7 @@ LIVEKIT_URL=https://your-livekit-server-url
 
 These are required for the voice agent functionality to work with your LiveKit project.
 
-## Contributing
-
+Visit us at (https://oneclickdeploy.co)
 
 
 Youtube (https://youtube.com/@fullstackdesk)
